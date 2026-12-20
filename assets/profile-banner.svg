@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
   <title id="title">Alphan Özcan</title>
   <desc id="desc">A dark blue banner with a mint ECG pulse and radio rings, labeled Robotics, Applied ML, and Open Source.</desc>
+  <style>
+    .scan { animation: sweep 8s linear infinite; }
+    .echo { animation: echo 4s ease-out infinite; }
+    .echo-2 { animation-delay: 2s; }
+    @keyframes sweep { 0% { stroke-dashoffset: 78; opacity: 0; } 12%, 72% { opacity: .95; } 88%, 100% { stroke-dashoffset: -248; opacity: 0; } }
+    @keyframes echo { 0% { r: 18px; opacity: 0; } 16% { opacity: .65; } 78%, 100% { r: 96px; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .scan, .echo { animation: none; opacity: 0; } }
+  </style>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1424"/><stop offset="1" stop-color="#192944"/></linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8aa6cc" stroke-opacity=".11"/></pattern>
@@ -12,7 +20,10 @@
     <circle cx="777" cy="143" r="104" opacity=".16"/>
     <circle cx="777" cy="143" r="78" opacity=".24"/>
     <circle cx="777" cy="143" r="52" opacity=".33"/>
+    <circle class="echo" cx="777" cy="143" r="18" opacity="0"/>
+    <circle class="echo echo-2" cx="777" cy="143" r="18" opacity="0"/>
     <path d="M653 143h53l12-15 12 23 19-59 15 87 18-36h119" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="scan" d="M653 143h53l12-15 12 23 19-59 15 87 18-36h119" pathLength="200" stroke="#f4fffb" stroke-width="4" stroke-dasharray="32 380" stroke-linecap="round" opacity="0"/>
   </g>
   <circle cx="777" cy="143" r="5" fill="#6ee7c5"/>
   <text x="55" y="139" fill="#f1f6ff" font-family="system-ui, sans-serif" font-weight="750" font-size="72">Alphan Özcan</text>
