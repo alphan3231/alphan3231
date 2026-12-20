@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Alphan Özcan</title>
+  <desc id="desc">A dark blue banner with a mint ECG pulse and radio rings, labeled Robotics, Applied ML, and Open Source.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1424"/><stop offset="1" stop-color="#192944"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8aa6cc" stroke-opacity=".11"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="298" rx="24" fill="url(#bg)" stroke="#364b68"/>
+  <rect x="1" y="1" width="958" height="298" rx="24" fill="url(#grid)"/>
+  <path d="M57 56h34" fill="none" stroke="#6ee7c5" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke="#6ee7c5">
+    <circle cx="777" cy="143" r="104" opacity=".16"/>
+    <circle cx="777" cy="143" r="78" opacity=".24"/>
+    <circle cx="777" cy="143" r="52" opacity=".33"/>
+    <path d="M653 143h53l12-15 12 23 19-59 15 87 18-36h119" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="777" cy="143" r="5" fill="#6ee7c5"/>
+  <text x="55" y="139" fill="#f1f6ff" font-family="system-ui, sans-serif" font-weight="750" font-size="72">Alphan Özcan</text>
+  <text x="58" y="189" fill="#b9cee8" font-family="system-ui, sans-serif" font-size="25">Robotics · Applied ML · Open Source</text>
+  <text x="58" y="248" fill="#6ee7c5" font-family="monospace" font-size="14" letter-spacing="2">FIELD NOTES / İZMİR, TÜRKİYE</text>
+</svg>
